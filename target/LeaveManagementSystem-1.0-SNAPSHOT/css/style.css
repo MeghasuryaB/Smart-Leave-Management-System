@@ -1,0 +1,50 @@
+/* ============================================================
+   Leave Management System – custom styles
+   Bootstrap 5 handles most layout; this adds minor overrides.
+   ============================================================ */
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* Navbar tweak */
+.navbar-brand {
+    font-size: 1.1rem;
+    letter-spacing: .5px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Table */
+.table th {
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+    color: #6c757d;
+}
+
+.table td {
+    font-size: .88rem;
+}
+
+/* Status badges */
+.badge {
+    font-size: .75rem;
+    padding: .35em .65em;
+    border-radius: 6px;
+}
+
+/* Flash message close button fix */
+.alert-dismissible .btn-close {
+    padding: .45rem .75rem;
+}
+
+/* Login card */
+.card.shadow-sm.p-4 {
+    border-radius: 12px;
+}
