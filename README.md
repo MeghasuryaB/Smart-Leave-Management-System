@@ -1,4 +1,4 @@
-# Leave Management System
+# Smart Leave Management System
 ### Java • Servlets • JSP • JDBC • MySQL • Bootstrap 5
 
 A fully functional web application for managing employee leave requests across
